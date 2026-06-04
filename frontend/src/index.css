@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-cyber-bg text-slate-100 font-sans antialiased overflow-x-hidden;
+    background-image: 
+      radial-gradient(at 0% 0%, rgba(56, 189, 248, 0.03) 0px, transparent 50%),
+      radial-gradient(at 100% 0%, rgba(167, 139, 250, 0.03) 0px, transparent 50%),
+      radial-gradient(at 50% 100%, rgba(52, 211, 153, 0.02) 0px, transparent 50%);
+  }
+}
+
+/* Custom Cyber Glass Utilities */
+.glass-panel {
+  @apply bg-cyber-card backdrop-blur-md border border-cyber-border rounded-xl shadow-glass transition-all duration-300;
+}
+
+.glass-panel:hover {
+  border-color: rgba(56, 189, 248, 0.15);
+}
+
+.glass-input {
+  @apply bg-[#0e111a]/80 border border-cyber-border rounded-lg px-4 py-2 text-slate-100 font-sans focus:outline-none focus:border-cyber-blue focus:shadow-glow-blue transition-all duration-300;
+}
+
+/* Animations */
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 10px rgba(56, 189, 248, 0.2);
+    border-color: rgba(56, 189, 248, 0.25);
+  }
+  50% {
+    box-shadow: 0 0 20px rgba(56, 189, 248, 0.4);
+    border-color: rgba(56, 189, 248, 0.5);
+  }
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 3s infinite ease-in-out;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #06070d;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #38bdf8;
+}
+
+/* Cyber Terminal Styling */
+.cyber-terminal {
+  @apply font-mono text-sm bg-slate-950 p-4 rounded-lg border border-slate-800 text-green-400 overflow-x-auto shadow-inner;
+}

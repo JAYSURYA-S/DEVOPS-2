@@ -1,0 +1,9 @@
+node_modules/
+backend/logs.db
+dist/
+.env
+__pycache__/
+*.pyc
+.DS_Store
+.idea/
+.vscode/
